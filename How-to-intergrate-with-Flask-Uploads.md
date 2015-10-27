@@ -1,6 +1,8 @@
 **Attention**: [Flask-Uploads](https://bitbucket.org/leafstorm/flask-uploads/) do not support Python 3.x, so you have to work in Python 2.x.
 
-###Config files
+###Config
+
+Create directory `uploads/` in root path.
 
 Add codes below to `config/default.py`:
 
@@ -93,3 +95,12 @@ def register_uploadsets(app):
 
 and call `register_uploadsets` in `create_app`.
 
+###Usage
+
+So you can use it like this:
+
+```py
+from ..utils.uploadsets import avatars
+
+// do something
+```
