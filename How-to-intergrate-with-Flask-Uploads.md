@@ -88,6 +88,7 @@ Add codes below to `application/__init__.py`:
 ```py
 def register_uploadsets(app):
     """Register UploadSets."""
+    from flask.ext.uploads import configure_uploads
     from .utils.uploadsets import avatars
 
     configure_uploads(app, (avatars))
