@@ -83,13 +83,13 @@ def random_filename():
 
 Add codes below to `application/__init__.py`:
 
-``py
+```py
 def register_uploadsets(app):
     """Register UploadSets."""
     from .utils.uploadsets import avatars
 
     configure_uploads(app, (avatars))
-``
+```
 
 and call `register_uploadsets` in `create_app`.
 
