@@ -102,5 +102,5 @@ So you can use it like this:
 ```py
 from ..utils.uploadsets import avatars
 
-// do something
+# do something
 ```
