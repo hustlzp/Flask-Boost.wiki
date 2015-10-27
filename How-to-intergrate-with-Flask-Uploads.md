@@ -96,6 +96,8 @@ def register_uploadsets(app):
 
 and call `register_uploadsets` in `create_app`.
 
+Add `'/uploads': os.path.join(app.config.get('PROJECT_PATH'), 'uploads')` to `app.wsgi_app = SharedDataMiddleware(app.wsgi_app, {})` in `application/__init__.py` in both development and production codes.
+
 ###Usage
 
 So you can use it like this:
