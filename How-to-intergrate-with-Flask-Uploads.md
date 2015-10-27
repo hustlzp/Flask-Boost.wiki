@@ -1,4 +1,4 @@
-**Attention**: [Flask-Uploads](https://bitbucket.org/leafstorm/flask-uploads/) do not support Python 3.x, so you have to work in Python 2.x.
+**Attention**: [Flask-Uploads](https://bitbucket.org/leafstorm/flask-uploads/) do not support Python 3.x, so you have to work with Python 2.x.
 
 ###Config
 
